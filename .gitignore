@@ -1,0 +1,11 @@
+# The installers go to GitHub Releases from the source repository's release workflow; nothing is kept here.
+*.dmg
+*.exe
+*.msi
+*.AppImage
+*.deb
+*.rpm
+*.app
+*.zip
+*.tar.gz
+.DS_Store
